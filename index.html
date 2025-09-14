@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Social Links</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="menu-icon">
+      <i class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- Profile -->
+  <section class="profile">
+    <img src="profil.jpg" alt="Profile" class="profile-pic">
+    <div class="profile-info">
+      <h2>Wilie? bisa jadi</h2>
+      <p class="role">RAJA IBLIS</p>
+    </div>
+  </section>
+
+  <!-- Social Links -->
+  <section class="links">
+    <button class="btn ig" onclick="openModal('https://instagram.com/steshhv')">
+      <i class="fab fa-instagram"></i> Instagram
+    </button>
+    <button class="btn email" onclick="openModal('mailto:wildanalvida@gmail.com')">
+      <i class="fas fa-envelope"></i> Email
+    </button>
+    <button class="btn discord" onclick="openModal('https://discord.gg/eHGcj6HUJd')">
+      <i class="fab fa-discord"></i> Discord
+    </button>
+    <button class="btn tiktok" onclick="openModal('https://tiktok.com/@ner_prst')">
+      <i class="fab fa-tiktok"></i> TikTok
+    </button>
+    <button class="btn wa" onclick="openModal('https://wa.me/6281411086900')">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </button>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="modalBody">
+        <iframe id="modalFrame" src="" frameborder="0"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Wilie? bisa jadi — Semua Hak Dilindungi</p>
+    <div class="footer-menu">
+      <a href="#">Menu</a> | 
+      <a href="#">Tentang Saya</a>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
